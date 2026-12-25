@@ -1,0 +1,21 @@
+# Installed packages and build output
+node_modules
+dist
+.vercel
+
+# Secrets and local settings
+.env*
+*.local
+
+# Logs
+*.log
+
+# Editor and system files
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Old site
+old-html-version
